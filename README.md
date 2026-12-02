@@ -1,108 +1,93 @@
 <div align="center">
 
-# Xboard-DKTheme
+# DKTheme-XBoard
 
-DK Theme 增强版 · Enhanced DK Theme for Xboard
+**为 XBoard 打造的 DKTheme 增强版 · Enhanced DK Theme for XBoard**
 
-更简洁 · 更轻量 · 独立运行
+简洁、轻量的 XBoard 用户主题 / A refined, lightweight user theme for XBoard
 
-A refined and standalone version of DK Theme for Xboard.
-
-<br/>
-
-简体中文 · English · Features · Credits
-
-<br/>
-
-基于 DK Theme 的 Xboard 主题修改项目
-
-An enhanced Xboard theme based on the original DK Theme.
+[简体中文](#简体中文) · [English](#english) · [下载 Download](#下载--download) · [安装 Installation](#安装--installation) · [原项目 Original projects](#原项目--original-projects)
 
 </div>
 
 ---
 
-## 📸 Preview | 项目预览
+## 简体中文
 
-<div align="center">
-<img src="assets/preview.png" width="90%" alt="Xboard DKTheme Preview"/>
+DKTheme-XBoard 是基于 DK Theme 修改的 XBoard 前端主题。它作为 XBoard 的主题包安装，不是独立的网站或服务。
 
-Project Preview · 项目界面预览
+### 下载
 
-</div>
+从 [GitHub Releases](https://github.com/ian-me/DKTheme-Next/releases/latest) 下载 **DKTheme-XBoard.zip**，或使用[最新版本直链](https://github.com/ian-me/DKTheme-Next/releases/latest/download/DKTheme-XBoard.zip)。上传时请保留 ZIP 压缩包，不要解压。
 
-## 📖 简介
+### 功能与语言
 
-Xboard-DKTheme 是一个基于原版 DK Theme 修改的主题项目。
+- 支持简体中文、English 和 한국어。
+- 首次访问默认显示简体中文；用户选择的语言会保存在浏览器中，并在后续访问时继续使用。
+- 主题调用当前 XBoard 站点的 API，不需要单独部署主题后端或代理服务。
+- 登录、账户、订单、订阅等数据与功能依赖正常运行的 XBoard 后端及其 API。
 
-本项目主要针对前端运行方式进行了调整，无需额外部署独立后端服务；主题仍通过 XBoard API 与 XBoard 后端通信。
+### 安装
 
-## ✨ Features | 特性
+1. 登录 XBoard 管理员后台。
+2. 打开**主题管理**，上传 **DKTheme-XBoard.zip**；请勿先解压。
+3. 在主题列表中选择 **DKTheme** 并应用。
+4. 刷新用户页面；如果仍显示旧页面，请执行浏览器强制刷新。
 
-| Feature | Description |
-| --- | --- |
-| 🚀 Standalone | 无需额外部署独立后端服务；仍通过 XBoard API 与 XBoard 后端通信 |
-| 🎨 UI Enhancement | 优化主题界面与使用体验 |
-| ⚡ Lightweight | 简化运行与部署流程 |
-| 🔧 Customization | 支持前端功能调整 |
+具体功能可能因 XBoard 版本、服务器配置及已启用模块而异。没有 XBoard 后端时，账户、订单和订阅功能无法使用。
 
-## 🌐 Introduction
+### 原项目
 
-Xboard-DKTheme is a modified version of the original DK Theme for Xboard.
+本项目基于以下项目进行修改，感谢原作者及贡献者：
 
-The project focuses on frontend independence: no separate backend service needs to be deployed, while the theme still uses the XBoard API to communicate with XBoard.
+- DK Theme：[https://github.com/Nice-Derrick/DK_Theme](https://github.com/Nice-Derrick/DK_Theme)
+- XBoard：[https://github.com/cedar2025/Xboard](https://github.com/cedar2025/Xboard)
 
-### Highlights
+### 免责声明与许可
 
-* Standalone frontend operation without deploying a separate backend service; the XBoard API is still used
-* Improved user experience
-* Simplified deployment
-* Customizable frontend implementation
+这是由社区维护的非官方修改版，与 DK Theme 或 XBoard 原作者及项目没有隶属或认可关系。此仓库中的代码按仓库所附 [MIT License](LICENSE) 提供；上游项目及其组件仍受各自许可证和版权声明约束。使用或再分发前，请查阅上游项目的许可证并保留适用的署名与声明。
 
-## 🛠️ Installation | 安装
+---
 
-> [!NOTE]
-> Installation instructions will be updated as the project evolves.
->
-> Please refer to the Xboard documentation for the deployment process and configure the theme according to the project instructions.
+## English
 
-## 🗺️ Roadmap | 开发计划
+DKTheme-XBoard is a modified XBoard frontend theme based on DK Theme. It is installed as an XBoard theme package, not as a standalone website or service.
 
-* [x] Standalone frontend implementation
-* [x] No separate backend deployment required; uses the XBoard API
-* [ ] UI improvements
-* [ ] Additional customization options
-* [ ] Documentation improvements
+### Download
 
-## 🙏 Credits | 鸣谢
+Download **DKTheme-XBoard.zip** from [GitHub Releases](https://github.com/ian-me/DKTheme-Next/releases/latest), or use the [latest-release direct link](https://github.com/ian-me/DKTheme-Next/releases/latest/download/DKTheme-XBoard.zip). Keep the file zipped when uploading; do not extract it first.
 
-This project is based on the following open-source projects.
+### Features and languages
 
-本项目基于以下开源项目开发，感谢原作者的贡献。
+- Supports Simplified Chinese, English, and Korean.
+- Simplified Chinese is the default on a first visit. The language selected by the user is saved in the browser and retained on later visits.
+- The theme uses the API of the current XBoard site; no separate theme backend or proxy service is required.
+- Login, account, order, and subscription data and features depend on a working XBoard backend and its API.
 
-* Original Theme: DK Theme
-* Platform: Xboard
+### Installation
 
-Special thanks to the original developers and contributors.
+1. Sign in to the XBoard administrator panel.
+2. Open **Theme Management** and upload **DKTheme-XBoard.zip** without extracting it.
+3. Select **DKTheme** from the theme list and apply it.
+4. Refresh the user page. If the old page remains, perform a hard refresh in your browser.
 
-## ⚠️ Disclaimer | 免责声明
+Available features may vary with the XBoard version, server configuration, and enabled modules. Account, order, and subscription features require the XBoard backend.
 
-This is an unofficial modification of the original DK Theme.
+### Original projects
 
-本项目为非官方修改版本，与原作者及原项目无直接关联。
+This project is modified from the following projects. Thanks to their original authors and contributors:
 
-All original credits and copyrights belong to their respective owners.
+- DK Theme: [https://github.com/Nice-Derrick/DK_Theme](https://github.com/Nice-Derrick/DK_Theme)
+- XBoard: [https://github.com/cedar2025/Xboard](https://github.com/cedar2025/Xboard)
 
-Please refer to the original project’s license for usage and redistribution requirements.
+### Disclaimer and licensing
+
+This is an unofficial community modification and is not affiliated with or endorsed by the DK Theme or XBoard authors or projects. Code in this repository is provided under the repository's [MIT License](LICENSE); upstream projects and their components remain subject to their respective licenses and copyright notices. Review the upstream licenses and retain applicable attributions and notices before using or redistributing them.
 
 ---
 
 <div align="center">
 
-Made with ❤️ for Xboard
-
-如果这个项目对你有帮助，欢迎点亮 ⭐ Star！
-
-If you find this project useful, consider giving it a ⭐ Star!
+Made for XBoard · 为 XBoard 而作
 
 </div>
