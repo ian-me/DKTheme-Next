@@ -1,0 +1,36 @@
+{
+  "name": "DKTheme",
+  "description": "DK Theme for XBoard — same-origin panel integration, Korean / English / Simplified Chinese",
+  "version": "1.0.0",
+  "images": "",
+  "configs": [
+    {
+      "label": "客服 Telegram 名称",
+      "placeholder": "例如 @support；留空则不显示",
+      "field_name": "telegram_contact_label",
+      "field_type": "input",
+      "default_value": ""
+    },
+    {
+      "label": "客服 Telegram 链接",
+      "placeholder": "例如 https://t.me/support",
+      "field_name": "telegram_contact_url",
+      "field_type": "input",
+      "default_value": ""
+    },
+    {
+      "label": "Telegram 群组名称",
+      "placeholder": "例如 @community；留空则不显示",
+      "field_name": "telegram_group_label",
+      "field_type": "input",
+      "default_value": ""
+    },
+    {
+      "label": "Telegram 群组链接",
+      "placeholder": "例如 https://t.me/community",
+      "field_name": "telegram_group_url",
+      "field_type": "input",
+      "default_value": ""
+    }
+  ]
+}
